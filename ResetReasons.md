@@ -1,6 +1,6 @@
 # MCU Device Reset Reasons
 The Microcontroller's `RCON` register contains details of the most recent reset / power-on event and is exposed via the
-[USB](UsbDeviceModel/Core/Reports/0x02.md) and [I<sup>2</sup>C](I2c/DeviceInformationBank.md) interfaces.  See the
+[USB](UsbDeviceModel-Core-Reports-0x02) and [I<sup>2</sup>C](I2c-DeviceInformationBank) interfaces.  See the
 [PIC32MM0256GPM028](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/mcu/PIC32MM0256GPM028.pdf) datasheet for details on how
 to interpret this register.
 
@@ -22,5 +22,5 @@ During some resets, snapshots of the Microcontroller's `ERROREPC`, `EPC`, `CAUSE
 ## MCU Exception Details
 For MCU general exceptions as well as FreeRTOS assertion, malloc and stack overflow failures, the MCU's `ERROREPC`, `EPC`, `CAUSE`, `DESAVE` and `RA` registers
 are persisted through the reset to allow retrieval for debugging.  The values of the registers immediately before the reset can be retrieved via the
-[I<sup>2</sup>C Device Information Bank](I2c/DeviceInformationBank.md) or with the [USB Device Status](UsbDeviceModel/Core/Reports/0x02.md) command, presuming
+[I<sup>2</sup>C Device Information Bank](I2c-DeviceInformationBank) or with the [USB Device Status](UsbDeviceModel-Core-Reports-0x02) command, presuming
 the system manages to boot that far.
