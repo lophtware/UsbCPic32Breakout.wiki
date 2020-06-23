@@ -1,18 +1,18 @@
-* [[Home|Home]]
-* [I2C Slave](I2c/Index)
-  * [[Device Information Bank|I2c/DeviceInformationBank]]
-  * [[I2C Interface Bank|I2c/I2cInterfaceBank]]
-  * [[USB Interface Bank|I2c/UsbInterfaceBank]]
-  * [[Device Information Bank|I2c/DeviceInformationBank]]
-  * [[ROM Bank|I2c/RomBank]]
-  * [[RAM Bank|I2c/RamBank]]
-* [[USB Device Model|UsbDeviceModel/Interfaces]]
-  * [[Acknowledgement Report|UsbDeviceModel/Reports/0x01]]
-  * [[Core Interface|UsbDeviceModel/Core/Interface]]
-  * [[I2C Interface|UsbDeviceModel/I2c/Interface]]
-  * [[SPI Interface|UsbDeviceModel/Spi/Interface]]
-  * [[USB Interface|UsbDeviceModel/Usb/Interface]]
-* [[In-Circuit Serial Programming|Icsp]]
-* [[Quirks|Quirks]]
-* [[Reset Reasons|ResetReasons]]
-* [[Schematics|Schematics.pdf]]
+* [Home](Home)
+* [I2C Slave](I2c-Index)
+  * [Device Information Bank](I2c-DeviceInformationBank)
+  * [I2C Interface Bank](I2c-I2cInterfaceBank)
+  * [USB Interface Bank](I2c-UsbInterfaceBank)
+  * [Device Information Bank](I2c-DeviceInformationBank)
+  * [ROM Bank](I2c-RomBank)
+  * [RAM Bank](I2c-RamBank)
+* [USB Device Model](UsbDeviceModel-Interfaces)
+  * [Acknowledgement Report](UsbDeviceModel-Reports-0x01)
+  * [Core Interface](UsbDeviceModel-Core-Interface)
+  * [I2C Interface](UsbDeviceModel-I2c-Interface)
+  * [SPI Interface](UsbDeviceModel-Spi-Interface)
+  * [USB Interface](UsbDeviceModel-Usb-Interface)
+* [In-Circuit Serial Programming](Icsp)
+* [Quirks](Quirks)
+* [Reset Reasons](ResetReasons)
+* [Schematics](Schematics.pdf)
