@@ -1,4 +1,20 @@
-pins = ["A2", "A3", "A4", "B0", "B1", "B2", "B3", "B4", "B5", "B7", "C9"]
+pins = ["A0", "A1", "A2", "A3", "A4", "B0", "B1", "B2", "B3", "B4", "B5", "B7", "B8", "B9", "C9"]
+pin_variants = {
+	"A0": "Lite Only",
+	"A1": "Lite Only",
+	"A2": "All",
+	"A3": "All",
+	"A4": "All",
+	"B0": "All",
+	"B1": "All",
+	"B2": "All",
+	"B3": "All",
+	"B4": "All",
+	"B5": "All",
+	"B7": "All",
+	"B8": "Lite Only",
+	"B9": "Lite Only",
+	"C9": "All"}
 
 def encoded_pin(name):
 	bank = ord(name[0]) - ord('A')
@@ -15,6 +31,7 @@ if __name__ == "__main__":
 		fd.write(
 """
 # Core - Pin Configuration ({pinName})
+**Supported Board Variants: {pinBoardVariants}**<br /><br />
 Report Type: IN / OUT<br />
 Report Size: 19 Bytes<br />
 Acknowledged By: [Command Acknowledgement](0x01.md)
@@ -102,6 +119,12 @@ It is not possible to assign the same ID to multiple pins - the pin assigned las
 | A2 | A3 | A4 | B0 | B1 | B2 | B3 | B4 | B5 | B7 | C9 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 0  | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | 10 |
+
+For the *Lite* board variant, the additional GPIO pins are assigned the following IDs:
+
+| A0 | A1 | B8 | B9 |
+|:--:|:--:|:--:|:--:|
+| 11 | 12 | 13 | 14 |
 
 <!--
 ### [0x01 - Timer](../../Timer/Interface.md)
@@ -525,6 +548,7 @@ Any pin can be assigned to this function.
 			bankId2Bits=(report_id & 0x30) >> 4,
 			pinIndex4Bits=report_id & 0x0f,
 			reportId6Bits=report_id & 0x3f,
-			pinName=pin_name
+			pinName=pin_name,
+			pinBoardVariants=pin_variants[pin_name]
 		))
 		fd.close()

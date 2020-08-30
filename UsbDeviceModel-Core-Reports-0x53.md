@@ -1,5 +1,6 @@
 
 # Core - Pin Configuration (B3)
+**Supported Board Variants: All**<br /><br />
 Report Type: IN / OUT<br />
 Report Size: 19 Bytes<br />
 Acknowledged By: [Command Acknowledgement](UsbDeviceModel-Core-Reports-0x01)
@@ -87,6 +88,12 @@ It is not possible to assign the same ID to multiple pins - the pin assigned las
 | A2 | A3 | A4 | B0 | B1 | B2 | B3 | B4 | B5 | B7 | C9 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 0  | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | 10 |
+
+For the *Lite* board variant, the additional GPIO pins are assigned the following IDs:
+
+| A0 | A1 | B8 | B9 |
+|:--:|:--:|:--:|:--:|
+| 11 | 12 | 13 | 14 |
 
 <!--
 ### [0x01 - Timer](UsbDeviceModel-Timer-Interface)
