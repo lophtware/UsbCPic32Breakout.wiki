@@ -39,9 +39,9 @@ variants run the same firmware (source re-use) but are not binary compatible.
 ## See Also
 [Hello, World !](HelloWorld) for the obligatory blinking LED.
 
-The [USB Device Model](UsbDeviceModel/Interfaces) page for a description of the device's USB structure and communications protocol.
+The [USB Device Model](UsbDeviceModel-Interfaces) page for a description of the device's USB structure and communications protocol.
 
-The [I<sup>2</sup>C](I2c/Index) page for information on interacting with the device via an I<sup>2</sup>C bus.
+The [I<sup>2</sup>C](I2c-Index) page for information on interacting with the device via an I<sup>2</sup>C bus.
 
 For applying firmware updates and uploading custom firmware there are two methods of [In-Circuit Serial Programming](Icsp).
 
