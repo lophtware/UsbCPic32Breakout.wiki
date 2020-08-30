@@ -1,4 +1,4 @@
-![The USB Type-C / PIC32 Breakout Board](Home-Board-200x168.png)
+![The USB Type-C / PIC32 Breakout Board](Home-Board-360x168.png)
 
 # USB Type-C / PIC32 Breakout Board
 The USB Type-C / PIC32 Breakout Board is a breadboarding and prototyping aid with firmware providing common functionality for a variety of general-purpose
@@ -7,6 +7,10 @@ plug-n-play for rapid prototyping without the need for an in-depth knowledge of 
 
 The chosen USB protocol for the stock firmware is _HID_ (Human Interface Device) because it is ubiquitous and does not require drivers or (significant)
 configuration of the Host to be up and running fast.  It _should just work_.
+
+There are two board variants.  The original, '_Full Fat_' variant (green), and a '_Lite_' variant (red) that provides more GPIO in a smaller footprint and at
+a lower sticker price by excluding the connector and most of the supporting ICs, with the compromise being less Host protection and mechanical robustness.  Both
+variants run the same firmware (source re-use) but are not binary compatible.
 
 ## Highlights and features
   - A 32-bit [PIC32MM0256GPM028](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/mcu/PIC32MM0256GPM028.pdf) MIPS microcontroller running at 24MHz and featuring:
@@ -23,25 +27,25 @@ configuration of the Host to be up and running fast.  It _should just work_.
     - Timers
     - Four Configurable Logic Cells (CLCs)
   - USB 2.0 Full Speed (12Mib/s) Compatible Human Interface Device (HID) Endpoints, negating the need for custom drivers
-  - USB Type-C power / CC pin capability detection - note this is _NOT_ USB PD ([FUSB303](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/usb/FUSB303.pdf))
-  - Programmable both via USB Type-C Debug Accessory Mode to allow firmware updates without opening an enclosure, or via GPIO pins ([ICSP](Icsp))
+  - (Full Fat) USB Type-C power / CC pin capability detection - note this is _NOT_ USB PD ([FUSB303](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/usb/FUSB303.pdf))
+  - (Full Fat) Programmable both via USB Type-C Debug Accessory Mode to allow firmware updates without opening an enclosure, or via GPIO pins ([ICSP](Icsp.md))
   - A +3.3V Low Drop-Out (LDO) Linear Regulator ([AP2114HA](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/power/AP2114HA-1.2TRG1.pdf)) capable of supplying a minimum 1A (derated to 150mA at 50 Celsius ambient, without a heatsink)
-  - Over-current protection of 1.5A (typical; 1.2A-1.8A) to protect the Host from breadboard disasters ([NCP367DPMUEC](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/usb/NCP367DPMUEC.pdf))
-  - Over-voltage protection up to +24V to protect the device and any breadboard circuitry ([NCP367DPMUEC](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/usb/NCP367DPMUEC.pdf))
+  - (Full Fat) Over-current protection of 1.5A (typical; 1.2A-1.8A) to protect the Host from breadboard disasters ([NCP367DPMUEC](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/usb/NCP367DPMUEC.pdf))
+  - (Full Fat) Over-voltage protection up to +24V to protect the device and any breadboard circuitry ([NCP367DPMUEC](https://github.com/lophtware/UsbCPic32Breakout/blob/master/doc/datasheets/usb/NCP367DPMUEC.pdf))
   - All GPIO pins capable of sourcing / sinking 10mA, enough to drive LEDs (remember a series resistor !)
   - Small board with mounting holes, occupying less than the 12-hole width of a standard breadboard strip
   - Firmware source, board schematics and examples
 
 ## See Also
-[Hello, World !](HelloWorld) for the obligatory blinking LED.
+[Hello, World !](HelloWorld.md) for the obligatory blinking LED.
 
-The [USB Device Model](UsbDeviceModel-Interfaces) page for a description of the device's USB structure and communications protocol.
+The [USB Device Model](UsbDeviceModel/Interfaces.md) page for a description of the device's USB structure and communications protocol.
 
-The [I<sup>2</sup>C](I2c-Index) page for information on interacting with the device via an I<sup>2</sup>C bus.
+The [I<sup>2</sup>C](I2c/Index.md) page for information on interacting with the device via an I<sup>2</sup>C bus.
 
-For applying firmware updates and uploading custom firmware there are two methods of [In-Circuit Serial Programming](Icsp).
+For applying firmware updates and uploading custom firmware there are two methods of [In-Circuit Serial Programming](Icsp.md).
 
-And as with everything else in life, there are a few ['quirks'](Quirks)...
+And as with everything else in life, there are a few ['quirks'](Quirks.md)...
 
 <p align="center">
 	<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This documentation is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International Licence</a>.
